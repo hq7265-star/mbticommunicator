@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #FAFAF9;
+  color: #374151;
+  -webkit-font-smoothing: antialiased;
+}
+
+.mbti-card {
+  @apply rounded-3xl shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] border-0 transition-all duration-500;
+}
+
+.mbti-card:hover {
+  @apply shadow-[0_8px_30px_-4px_rgba(0,0,0,0.08)] transform -translate-y-0.5;
+}
+
+.gradient-bg {
+  background-color: #FAFAF9;
+  background-image: 
+    radial-gradient(at 0% 0%, #FFF5F5 0px, transparent 50%),
+    radial-gradient(at 100% 0%, #F0F9FF 0px, transparent 50%),
+    radial-gradient(at 100% 100%, #F5F3FF 0px, transparent 50%),
+    radial-gradient(at 0% 100%, #ECFDF5 0px, transparent 50%);
+}
